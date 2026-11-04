@@ -172,9 +172,21 @@ fn install_css() {
     }
 }
 
+
 fn default_file_path() -> String {
-    let mut path = std::env::current_dir().unwrap_or_else(|_| PathBuf::from("."));
-    path.push(DEFAULT_FILE_NAME);
+    // Absolute path you asked for
+    let mut path = PathBuf::from("/home/mateogrgic/Downloads");
+    path.push(DEFAULT_FILE_NAME); // "lipogram.txt"
+
+    // Make sure the directory exists – write_file_with_backup will error out
+    // if it can’t create the parent, so we do it here just in case.
+    if let Some(parent) = path.parent() {
+        if !parent.exists() {
+            fs::create_dir_all(parent)
+                .expect("failed to create ~/Downloads directory");
+        }
+    }
+
     path.display().to_string()
 }
 
