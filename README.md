@@ -1,4 +1,6 @@
-# Lipogram Editor
+# Lipogram Editor  
+
+<img width="1894" height="1668" alt="Screenshot From 2026-12-01 08-43-50" src="https://github.com/user-attachments/assets/87440765-b9dd-453c-8646-b78a5cb73ef7" />  
 
 I often write lipograms, but I often found myself slipping up, especially when writing lipograms with multiple letters. So I wrote a prompt, I guess. This was (mostly) `vibecoded` with DeepSeek v4.1 flash & Claude. If you have suggestions, PRs, issues, or anything else for this terrible project, they are welcome. Code is public in case anyone else would find this useful for themselves.  
 
