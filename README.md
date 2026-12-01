@@ -1,8 +1,8 @@
 # Lipogram Editor
 
-A minimal GTK4 / libadwaita editor for writing [lipograms](https://en.wikipedia.org/wiki/Lipogram) — texts that avoid one or more letters.
+I often write lipograms, but I often found myself slipping up, especially when writing lipograms with multiple letters. So I wrote a prompt, I guess. This was (mostly) `vibecoded` with DeepSeek v4.1 flash & Claude. If you have suggestions, PRs, issues, or anything else for this terrible project, they are welcome. Code is public in case anyone else would find this useful for themselves.  
 
-Type the letters to avoid into the **Forbidden** field and every occurrence is underlined in red while the footer keeps a live count. Turn on **Block typing** to stop those characters from ever reaching the page.
+A minimal GTK4 / libadwaita editor for writing [lipograms](https://en.wikipedia.org/wiki/Lipogram) — texts that avoid one or more letters.
 
 ## Features
 
@@ -19,28 +19,6 @@ Type the letters to avoid into the **Forbidden** field and every occurrence is u
   panel, recent files, drag and drop, and a save-on-close prompt.
 - **Command-line friendly** — `lipogram_editor file.txt` opens the file, and the app registers
   as a `text/plain` handler.
-
-## Keyboard shortcuts
-
-| Shortcut | Action |
-| --- | --- |
-| `Ctrl+N` | New document |
-| `Ctrl+O` | Open file |
-| `Ctrl+S` | Save |
-| `Ctrl+Shift+S` | Save as |
-| `Ctrl+F` | Find |
-| `Ctrl+Z` / `Ctrl+Shift+Z` | Undo / redo |
-| `Ctrl++` / `Ctrl+-` / `Ctrl+0` | Zoom in / out / reset |
-| `Ctrl+Q` | Quit |
-
-## Build and run
-
-Requires GTK ≥ 4.10, libadwaita ≥ 1.5 and a Rust toolchain.
-
-```sh
-cargo run --release
-cargo run --release -- path/to/file.txt
-```
 
 ## Install
 
@@ -61,12 +39,6 @@ application menu and can be chosen as a default text editor.
 | `~/.local/share/lipogram-editor/recovery/draft.txt` | Recovery draft for untitled documents |
 
 Backup retention defaults to 20 copies per file and is configurable under **Preferences**.
-
-## Tests
-
-```sh
-cargo test
-```
 
 ## License
 
