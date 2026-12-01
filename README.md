@@ -67,3 +67,7 @@ Backup retention defaults to 20 copies per file and is configurable under **Pref
 ```sh
 cargo test
 ```
+
+## License
+
+Released under the [MIT License](LICENSE).

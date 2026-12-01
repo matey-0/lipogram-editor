@@ -1,0 +1,16 @@
+# Build artifacts
+/target
+**/*.rs.bk
+
+# Editor and OS noise
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Local test output
+*.log
