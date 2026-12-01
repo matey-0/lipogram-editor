@@ -2,7 +2,8 @@
 name = "lipogram_editor"
 version = "0.1.0"
 edition = "2021"
+description = "A minimal GTK4 editor for writing lipograms"
 
 [dependencies]
-gtk = { package = "gtk4", version = "0.7" }
-glib = "0.8"
+gtk = { package = "gtk4", version = "0.9", features = ["v4_10"] }
+adw = { package = "libadwaita", version = "0.7", features = ["v1_5"] }

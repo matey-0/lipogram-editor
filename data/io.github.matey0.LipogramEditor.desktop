@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Lipogram Editor
+GenericName=Text Editor
+Comment=Write lipograms with forbidden-letter highlighting
+Exec=lipogram_editor %f
+Icon=io.github.matey0.LipogramEditor
+Terminal=false
+Categories=Utility;TextEditor;GTK;
+Keywords=lipogram;editor;text;writing;constraint;
+StartupNotify=true
+MimeType=text/plain;
